@@ -1,0 +1,44 @@
+{
+  "reconciliation": {
+    "ledger_rows": 5,
+    "bank_rows": 5,
+    "conciliado": 4,
+    "discrepancia_fecha": 1,
+    "omision_banco": 0,
+    "omision_contabilidad": 0,
+    "match_rate_pct": 100.0,
+    "ledger_total_cents": 112635,
+    "bank_total_cents": 112635,
+    "balance_gap_cents": 0,
+    "omision_banco_amount_cents": 0,
+    "omision_contabilidad_amount_cents": 0,
+    "gap_explained_cents": 0,
+    "gap_residual_cents": 0,
+    "reconciles": true,
+    "date_tolerance_days": 2
+  },
+  "cashflow": {
+    "base_currency": "PEN",
+    "current_cash_cents": 112635,
+    "current_cash_estimated": true,
+    "average_daily_burn_cents": 4775,
+    "runway_days": 23.58848167539267,
+    "fx_rates": {
+      "USD/PEN": "3.75",
+      "PEN/USD": "0.2666666667",
+      "EUR/USD": "1.08",
+      "USD/EUR": "0.9259259259",
+      "EUR/PEN": "4.05",
+      "PEN/EUR": "0.2469135802"
+    },
+    "warnings": [
+      "Sin endpoint FX configurado; se usan tasas históricas offline.",
+      "No se encontró saldo bancario; liquidez usa flujo neto del período como estimación."
+    ]
+  },
+  "recommendations": [
+    "Revise las partidas no conciliadas y solicite respaldo antes de registrar ajustes.",
+    "Mantenga una reserva de liquidez para cubrir compromisos operativos próximos.",
+    "Confirme con el banco las diferencias de fecha y los cargos identificados."
+  ]
+}
